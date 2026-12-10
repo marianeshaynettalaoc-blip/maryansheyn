@@ -1,0 +1,887 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Pink World ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #fff0f5, #ffe1ec, #fff7fa);
+  font-family: 'DM Sans', sans-serif;
+  color: #a75d7c;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+header {
+  text-align: center;
+  padding: 65px 20px 35px;
+}
+
+header .bow {
+  font-size: 55px;
+  animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 7vw, 55px);
+  color: #d66f9b;
+  margin: 12px 0;
+}
+
+header p {
+  color: #bd829d;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.line {
+  width: 90px;
+  height: 2px;
+  background: #e9a6c0;
+  margin: 22px auto;
+}
+
+.intro {
+  max-width: 650px;
+  margin: 0 auto 35px;
+  padding: 25px;
+  text-align: center;
+  background: #ffffffa6;
+  border: 1px solid #f6c6d9;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #d98eac25;
+  transition: .4s;
+}
+
+.intro:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px #d98eac55;
+}
+
+.intro h2 {
+  font-family: 'Playfair Display', serif;
+  color: #d66f9b;
+  margin-bottom: 12px;
+}
+
+.intro p {
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+  padding: 15px 20px 60px;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  text-align: center;
+  margin: 35px 0 22px;
+  color: #d66f9b;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff9fc;
+  border: 1px solid #f5c5d9;
+  padding: 28px 20px;
+  border-radius: 23px;
+  text-align: center;
+  min-height: 190px;
+  box-shadow: 0 6px 20px #d88eaa20;
+  transition: all .4s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.035);
+  box-shadow: 0 16px 35px #df8eaf65;
+  background: #fff;
+  border-color: #e89bb9;
+}
+
+.card .icon {
+  font-size: 35px;
+  display: block;
+  margin-bottom: 12px;
+  transition: .4s;
+}
+
+.card:hover .icon {
+  transform: scale(1.3) rotate(-10deg);
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #d66f9b;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #b77d97;
+  line-height: 1.8;
+}
+
+
+.card::after {
+  content: "♡";
+  position: absolute;
+  right: 13px;
+  top: 9px;
+  color: #f0b0c9;
+  font-size: 20px;
+  transition: .4s;
+}
+
+.card:hover::after {
+  transform: rotate(25deg) scale(1.5);
+  color: #e779a4;
+}
+
+.tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.tag {
+  background: #ffe2ed;
+  border: 1px solid #f6c2d7;
+  padding: 9px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  color: #c66e93;
+  transition: .3s;
+}
+
+.tag:hover {
+  background: #e98db3;
+  color: white;
+  transform: scale(1.08);
+}
+
+footer {
+  text-align: center;
+  padding: 35px 15px;
+  background: #ffe1ec;
+  color: #c17a99;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@media(max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .card {
+    padding: 23px 12px;
+    min-height: 180px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="bow">🎀</div>
+  <h1>Welcome to My World</h1>
+  <p>A LITTLE PLACE FULL OF PINK & DREAMS ♡</p>
+  <div class="line"></div>
+</header>
+
+<div class="container">
+
+  <div class="intro">
+    <h2>♡ A Little About Me ♡</h2>
+    <p>
+      Hello, lovely! Welcome to my little corner of the internet.
+      I'm a sweet, shy and friendly soul with a quiet side,
+      a romantic heart, and a love for adventures.
+      I believe in dreaming big, enjoying little moments,
+      and being unapologetically myself. 🌷
+    </p>
+  </div>
+
+  
+<h2 class="section-title">୨୧ My Personality</h2>
+
+<a href="https://www.pinterest.com/search/pins/?q=soft%20girl%20personality%20aesthetic"
+   target="_blank"
+   rel="noopener noreferrer"
+   class="card personality-card">
+
+  <span class="icon">🩰</span>
+  <h3>That's Me!</h3>
+
+  <p>A little shy, a little quiet, but full of love and confidence.</p>
+
+  <div class="tags">
+    <span class="tag">Sweet</span>
+    <span class="tag">Friendly</span>
+    <span class="tag">Shy</span>
+    <span class="tag">Adventurous</span>
+    <span class="tag">Quiet</span>
+    <span class="tag">Romantic</span>
+    <span class="tag">Confident</span>
+    <span class="tag">Introverted</span>
+  </div>
+
+</a>
+
+<style>
+.personality-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: all .4s ease;
+}
+
+.personality-card:hover {
+  transform: translateY(-8px);
+  background: #fff;
+  box-shadow: 0 16px 35px #df8eaf65;
+  border-color: #e98bb4;
+}
+
+.personality-card .icon {
+  display: block;
+  transition: .4s ease;
+}
+
+.personality-card:hover .icon {
+  transform: scale(1.2) rotate(-10deg);
+}
+</style>
+
+
+  <h2 class="section-title">♡ My Favorite Things</h2>
+
+  <div class="grid">
+
+    <div class="card">
+  <span class="icon">🎧</span>
+  <h3>Favorite Songs</h3>
+  <p>My favorite songs ♡</p>
+
+  <div class="tags">
+    <a class="tag"
+       href="https://www.youtube.com/results?search_query=The+Only+Exception+Paramore"
+       target="_blank">
+       🎵 The Only Exception - Paramore
+    </a>
+
+    <a class="tag"
+       href="https://www.youtube.com/results?search_query=Baby+123+Raproject+Mix+Madamsauce"
+       target="_blank">
+       🎵 Baby 123 - Raproject Mix
+    </a>
+
+    <a class="tag"
+       href="https://www.youtube.com/results?search_query=Levitate+Dua+Lipa"
+       target="_blank">
+       🎵 Levitate - Dua Lipa
+    </a>
+  </div>
+</div>    
+
+<div class="card" onclick="showMessage('🌷 My Hobbies', 'Add the activities you enjoy doing here!')">
+  <span class="icon">🌷</span>
+  <h3>My Hobbies</h3>
+  <p>
+    I love spending my free time doing things that make me happy,
+    especially dancing! Dancing is one of my favorite hobbies because
+    it allows me to express myself, show my creativity, and feel the music.
+    I enjoy learning new moves, trying different dance styles, and simply
+    dancing whenever I get the chance. It makes me feel confident, free,
+    and full of joy. ♡
+  </p>
+
+  <h4>My Favorite Dance Performances ♡</h4>
+
+  <ul>
+    <li>
+      🌷 <a href="https://www.youtube.com/watch?v=j3gW9n-W8y4"
+      target="_blank" rel="noopener noreferrer">
+        1MILLION Dance Studio – Judas
+      </a>
+    </li>
+    <li>
+      💗 <a href="https://www.youtube.com/watch?v=IKwNKze8IHY"
+      target="_blank" rel="noopener noreferrer">
+        Brotherhood – I Want You Back
+      </a>
+    </li>
+  </ul>
+</div>
+
+    <div class="card" onclick="showMessage('✨ Random Facts', 'Add cute, funny or unexpected facts about yourself!')">
+      <span class="icon">✨</span>
+      <h3>Random Facts</h3>
+      <p>A few little things about me: I have a sweet tooth and absolutely love sweets! I'm someone who can be childish and playful at times, but I can also be mature when the situation calls for it. I'm friendly and love making connections with people, although I have a little temper sometimes and can get upset easily. Despite my flaws, I consider myself a loyal person who values genuine friendships and always appreciates the people who stay by my side. I'm not perfect, but that's what makes me uniquely me. </p>
+    </div>
+
+    <div class="card" onclick="showMessage('☁ Dreams & Goals', 'Write your dreams, goals and the future you imagine!')">
+      <span class="icon">☁️</span>
+      <h3>Dreams & Goals</h3>
+      <p>One of my biggest dreams in life is to become successful, not only for myself but also for my family and my future self. I want to give my family a comfortable and happy life, make them proud, and repay all the love, sacrifices, and support they have given me. I have so many dreams and career paths that I want to pursue. I dream of becoming a flight attendant because I want to travel the world, explore different places, and experience new adventures. I also dream of becoming an accountant or a teacher because I want to build a stable future and make a positive difference in other people's lives. I know that achieving these dreams won't always be easy, but I promise myself to keep working hard, stay determined, and never give up. Someday, I hope my future self will look back and be proud of the person I became. Everything I do today is for the beautiful future I'm dreaming of.</p>
+    </div>
+
+  </div>
+
+
+
+<!-- MY FAVORITE FOODS -->
+<section class="food-section">
+
+  <h2 class="section-title">♡ My Favorite Foods ♡</h2>
+
+  <p class="food-subtitle">
+    A collection of foods that I love! 🎀
+  </p>
+
+  <div class="food-container">
+
+    <a href="https://www.allrecipes.com/recipe/11973/spaghetti-carbonara-ii/"
+       target="_blank" rel="noopener noreferrer" class="food-card">
+      <img src="https://www.allrecipes.com/thmb/Vg2cRidr2zcYhWGvPD8M18xM_WY=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/11973-spaghetti-carbonara-ii-DDMFS-4x3-6edea51e421e4457ac0c3269f3be5157.jpg" alt="Carbonara">
+      <h3>Carbonara</h3>
+      <p>A delicious pasta dish with flavorful sauce and cheese.</p>
+      <div class="rating">★★★★★ 5/5</div>
+    </a>
+
+    <a href="https://www.allrecipes.com/recipe/240376/homemade-pepperoni-pizza/"
+   target="_blank" rel="noopener noreferrer" class="food-card">
+      <img src="https://static.vecteezy.com/system/resources/previews/055/366/232/non_2x/close-up-of-a-slice-of-pizza-with-melted-cheese-and-pepperoni-shallow-depth-of-field-free-photo.jpg" alt="Pizza">
+      <h3>Pizza</h3>
+      <p>A tasty baked dish topped with cheese, sauce, and different toppings.</p>
+      <div class="rating">★★★★★ 5/5</div>
+    </a>
+
+    <a href="https://www.allrecipes.com/recipe/72657/best-hamburger-ever/"
+   target="_blank" rel="noopener noreferrer" class="food-card">
+      <img src="https://www.foodandwine.com/thmb/XE8ubzwObCIgMw7qJ9CsqUZocNM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/MSG-Smash-Burger-FT-RECIPE0124-d9682401f3554ef683e24311abdf342b.jpg" alt="Burger">
+      <h3>Burger</h3>
+      <p>A sandwich filled with a juicy patty, vegetables, and delicious sauce.</p>
+      <div class="rating">★★★★☆ 4/5</div>
+    </a>
+
+    <a href="https://www.allrecipes.com/recipe/8805/crispy-fried-chicken/"
+   target="_blank" rel="noopener noreferrer" class="food-card">
+      <img src="https://f000.backblazeb2.com/file/recipekit-bucket/20240717204043-fried-20chicken.png?width=750" alt="Fried Chicken">
+      <h3>Fried Chicken</h3>
+      <p>Crispy and juicy chicken seasoned and fried to perfection.</p>
+      <div class="rating">★★★★★ 5/5</div>
+    </a>
+
+   <a href="https://www.allrecipes.com/recipe/233928/how-to-make-vanilla-ice-cream/"
+   target="_blank" rel="noopener noreferrer" class="food-card">
+      <img src="https://www.thedailymeal.com/img/gallery/the-ultimate-ice-cream-brands-ranked/l-intro-1660338932.jpg" alt="Ice Cream">
+      <h3>Ice Cream</h3>
+      <p>A sweet and creamy frozen dessert available in different flavors.</p>
+      <div class="rating">★★★★★ 5/5</div>
+    </a>
+
+    <a href="https://panlasangpinoy.com/pork-sisig/"
+       target="_blank" rel="noopener noreferrer" class="food-card">
+      <img src="https://www.unileverfoodsolutions.com.ph/dam/global-ufs/mcos/SEA/calcmenu/recipes/PH-recipes/appetisers/sizzling-pork-sisig-manila/sizzling-pork-sisig-manila-main.jpg" alt="Sisig">
+      <h3>Sisig</h3>
+      <p>A flavorful Filipino dish with seasoned, chopped meat.</p>
+      <div class="rating">★★★★★ 5/5</div>
+    </a>
+
+  </div>
+</section>
+
+<style>
+.food-section {
+  max-width: 1000px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+.food-subtitle {
+  text-align: center;
+  color: #bd829d;
+  font-size: 14px;
+  margin: -10px 0 28px;
+}
+
+.food-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.food-card {
+  display: block;
+  text-decoration: none;
+  background: #fff9fc;
+  border: 1px solid #f5c5d9;
+  border-radius: 22px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 6px 20px #d88eaa25;
+  transition: all .4s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.food-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: #fff;
+  box-shadow: 0 16px 35px #df8eaf65;
+  border-color: #e98bb4;
+}
+
+.food-card img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: .5s ease;
+}
+
+.food-card:hover img {
+  transform: scale(1.04);
+}
+
+.food-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #d66f9b;
+  margin: 15px 0 8px;
+  font-size: 21px;
+}
+
+.food-card p {
+  color: #b77d97;
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 45px;
+}
+
+.rating {
+  color: #e78aad;
+  font-size: 15px;
+  margin-top: 12px;
+  letter-spacing: 2px;
+}
+
+@media(max-width: 500px) {
+  .food-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .food-card {
+    padding: 10px;
+  }
+
+  .food-card img {
+    height: 115px;
+  }
+}
+</style>
+
+
+ 
+
+
+<!-- MY FAVORITE COLLECTION -->
+<section class="collection-section">
+
+  <h2 class="section-title">୨୧ My Favorite Collection</h2>
+  <p class="food-subtitle">
+    Little things that make me happy! ♡
+  </p>
+
+  <div class="collection-container">
+
+    <a href="https://www.pinterest.com/search/pins/?q=beautiful%20flowers"
+       target="_blank" rel="noopener noreferrer" class="collection-card">
+      <span class="collection-icon">🌸</span>
+      <h3>Favorite Flowers</h3>
+      <p>Flowers that I find beautiful and lovely.</p>
+      <div class="tags">
+        <span class="tag">Roses</span>
+        <span class="tag">Tulips</span>
+        <span class="tag">Sunflowers</span>
+      </div>
+    </a>
+
+    <a href="https://www.pinterest.com/search/pins/?q=vanilla%20floral%20perfumes"
+       target="_blank" rel="noopener noreferrer" class="collection-card">
+      <span class="collection-icon">🧴</span>
+      <h3>Favorite Perfumes</h3>
+      <p>Scents that make me feel fresh and confident.</p>
+      <div class="tags">
+        <span class="tag">Floral scents</span>
+        <span class="tag">Vanilla</span>
+        <span class="tag">Sweet scents</span>
+      </div>
+    </a>
+
+    <a href="https://www.pinterest.com/search/pins/?q=milk%20tea%20iced%20coffee%20matcha"
+       target="_blank" rel="noopener noreferrer" class="collection-card">
+      <span class="collection-icon">🧋</span>
+      <h3>Favorite Drinks</h3>
+      <p>My favorite drinks to enjoy anytime.</p>
+      <div class="tags">
+        <span class="tag">Milk tea</span>
+        <span class="tag">Iced coffee</span>
+        <span class="tag">Matcha Latte</span>
+      </div>
+    </a>
+
+    <a href="https://www.pinterest.com/search/pins/?q=cute%20girly%20accessories"
+       target="_blank" rel="noopener noreferrer" class="collection-card">
+      <span class="collection-icon">🎀</span>
+      <h3>Favorite Accessories</h3>
+      <p>Little accessories that complete my style.</p>
+      <div class="tags">
+        <span class="tag">Ribbons</span>
+        <span class="tag">Earrings</span>
+        <span class="tag">Necklaces</span>
+      </div>
+    </a>
+
+    <a href="https://www.pinterest.com/search/pins/?q=cute%20girly%20outfits"
+       target="_blank" rel="noopener noreferrer" class="collection-card">
+      <span class="collection-icon">👗</span>
+      <h3>Favorite Outfits</h3>
+      <p>Styles that make me feel pretty and confident.</p>
+      <div class="tags">
+        <span class="tag">Dresses</span>
+        <span class="tag">Cute tops</span>
+        <span class="tag">Skirts</span>
+      </div>
+    </a>
+
+    <a href="https://www.pinterest.com/search/pins/?q=pastel%20pink%20aesthetic%20colors"
+       target="_blank" rel="noopener noreferrer" class="collection-card">
+      <span class="collection-icon">💗</span>
+      <h3>Favorite Colors</h3>
+      <p>Colors that match my personality and aesthetic.</p>
+      <div class="tags">
+        <span class="tag">Baby pink</span>
+        <span class="tag">White</span>
+        <span class="tag">Pastel colors</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<style>
+.collection-section {
+  max-width: 1000px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+.collection-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.collection-card {
+  display: block;
+  text-decoration: none;
+  background: #fff9fc;
+  border: 1px solid #f5c5d9;
+  border-radius: 22px;
+  padding: 22px 15px;
+  text-align: center;
+  box-shadow: 0 6px 20px #d88eaa25;
+  transition: all .4s ease;
+  cursor: pointer;
+}
+
+.collection-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  background: #fff;
+  box-shadow: 0 16px 35px #df8eaf65;
+  border-color: #e98bb4;
+}
+
+.collection-icon {
+  font-size: 38px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.collection-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #d66f9b;
+  margin: 12px 0;
+  font-size: 21px;
+}
+
+.collection-card p {
+  color: #b77d97;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+.tag {
+  background: #ffe5ef;
+  color: #c76c91;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+@media(max-width: 500px) {
+  .collection-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .collection-card {
+    padding: 15px 10px;
+  }
+}
+</style>
+
+
+
+<!-- PLACES I WANT TO VISIT -->
+<section class="travel-section">
+
+  <h2 class="section-title">✈️ Places I Want to Visit</h2>
+
+  <p class="food-subtitle">
+    A little travel bucket list of my dream destinations! ☁️
+  </p>
+
+  <div class="travel-container">
+
+    <!-- JAPAN -->
+    <a href="https://www.japan.travel/en/"
+       target="_blank" rel="noopener noreferrer" class="travel-card">
+      <img src="https://th.bing.com/th/id/OIP._PGntJunpGB6xrZSAWQPSgHaFj?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Japan">
+      <div class="travel-info">
+        <h3>🇯🇵 Japan</h3>
+        <p>I want to experience the beautiful cherry blossoms, explore the streets, and enjoy Japanese culture.</p>
+        <span class="travel-label">Dream destination ♡</span>
+      </div>
+    </a>
+
+    <!-- PARIS -->
+    <a href="https://parisjetaime.com/eng/"
+       target="_blank" rel="noopener noreferrer" class="travel-card">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800" alt="Paris">
+      <div class="travel-info">
+        <h3>🇫🇷 Paris, France</h3>
+        <p>I dream of seeing the Eiffel Tower, visiting beautiful cafés, and experiencing the romantic atmosphere.</p>
+        <span class="travel-label">Dream destination ♡</span>
+      </div>
+    </a>
+
+    <!-- SWITZERLAND -->
+    <a href="https://www.myswitzerland.com/en/"
+       target="_blank" rel="noopener noreferrer" class="travel-card">
+      <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800" alt="Switzerland">
+      <div class="travel-info">
+        <h3>🇨🇭 Switzerland</h3>
+        <p>I want to see the breathtaking mountains, beautiful scenery, and peaceful landscapes.</p>
+        <span class="travel-label">Dream destination ♡</span>
+      </div>
+    </a>
+
+    <!-- BALI -->
+    <a href="https://www.indonesia.travel/gb/en/destination/bali-nusa-tenggara/bali/"
+       target="_blank" rel="noopener noreferrer" class="travel-card">
+      <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?w=800" alt="Bali">
+      <div class="travel-info">
+        <h3>🇮🇩 Bali, Indonesia</h3>
+        <p>I want to enjoy the beaches, beautiful nature, and relaxing tropical views.</p>
+        <span class="travel-label">Dream destination ♡</span>
+      </div>
+    </a>
+
+    <!-- NETHERLANDS -->
+    <a href="https://www.holland.com/global/tourism.htm"
+       target="_blank" rel="noopener noreferrer" class="travel-card">
+      <img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?w=800" alt="Netherlands">
+      <div class="travel-info">
+        <h3>🇳🇱 Netherlands</h3>
+        <p>I dream of visiting the beautiful Netherlands, seeing the colorful tulip fields, exploring Amsterdam's charming canals, and experiencing its beautiful scenery.</p>
+        <span class="travel-label">Dream destination ♡</span>
+      </div>
+    </a>
+
+    <!-- THAILAND -->
+    <a href="https://www.tourismthailand.org/"
+       target="_blank" rel="noopener noreferrer" class="travel-card">
+      <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=800" alt="Thailand">
+      <div class="travel-info">
+        <h3>🇹🇭 Thailand</h3>
+        <p>I want to explore Thailand's beautiful temples, enjoy its delicious food, visit amazing beaches, and experience its colorful culture.</p>
+        <span class="travel-label">Dream destination ♡</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
+<style>
+
+/* DREAM DESTINATIONS */
+
+.travel-section {
+  max-width: 1000px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+.travel-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.travel-card {
+  display: block;
+  text-decoration: none;
+  background: #fff9fc;
+  border: 1px solid #f5c5d9;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px #d88eaa25;
+  transition: .4s ease;
+  cursor: pointer;
+  color: inherit;
+}
+
+.travel-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 35px #df8eaf65;
+  border-color: #e98bb4;
+}
+
+.travel-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  transition: .5s;
+}
+
+.travel-card:hover img {
+  transform: scale(1.06);
+}
+
+.travel-info {
+  padding: 18px;
+  text-align: center;
+}
+
+.travel-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #d66f9b;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.travel-card p {
+  color: #b77d97;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.travel-label {
+  display: inline-block;
+  background: #ffe2ed;
+  color: #c66e93;
+  border-radius: 30px;
+  padding: 8px 13px;
+  font-size: 11px;
+  margin-top: 13px;
+}
+
+@media(max-width: 500px) {
+  .travel-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .travel-card img {
+    height: 120px;
+  }
+
+  .travel-info {
+    padding: 12px;
+  }
+}
+
+</style>
+
+ <h2 class="section-title">💌 A Little Reminder</h2>
+
+  <div class="intro">
+    <h2>To My Future Self ♡</h2>
+    <p>
+      Keep growing, keep glowing, and never stop dreaming.
+      You are allowed to be soft and strong at the same time.
+      Your story is still being written. 🎀
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  Made with love, pink dreams & a little sparkle ♡
+  <p style="margin-top:10px;font-size:12px;">© My Little World ୨୧</p>
+</footer>
+
+<script>
+function showMessage(title, message) {
+  alert(title + "\n\n" + message);
+}
+</script>
+
+
+</body>
+</html>
